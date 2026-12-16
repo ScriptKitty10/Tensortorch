@@ -2,9 +2,6 @@ import numpy as np
 import time
 import random
 import matplotlib.pyplot as plt
-
-import ghhgj
-
 import tensorflow as tf
 import keras
 from keras.utils import to_categorical

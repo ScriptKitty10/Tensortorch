@@ -1,16 +1,21 @@
 # Tensortorch
+A small deep learning framework built from scratch in Python/NumPy.
 
-World's best deep learning framework!
+## Features
+- Feedforward layer with customizable parameters
+- Wide variety of activation functions
+- Loss functions with derivatives
+- Training loop 
+- Backpropagation algorithm
+- Regularization
+- Metrics and data plotting
 
-# Note:
-**THIS IS STILL IN DEVELOPMENT**
+## Example
+model = FeedForwardNeuralNet([
+    DenseLayer(50, "relu", 784),
+    DenseLayer(50, "relu", 50),
+    DenseLayer(10, "softmax", 50),
+])
+model.compile("sgd", "cce", ["accuracy"])
+model.fit(x, 0.03, 10, 8, None)
 
-
-
-The tensor ain't flowing...
-
-and the py ain't torchin'...
-
-...for now
-
-Thanks to Keras framework for inspiring names 
